@@ -87,71 +87,81 @@ Use Live Server in VS Code for a better development experience:
 
 ---
 
-## ✨ Features
+---
 
-- 📅 Organize and manage daily routines
-- ⏰ Set reminders for important tasks
-- 📊 Track daily productivity and habits
-- 📱 Simple and intuitive user interface
-- 🎯 Designed for users with structured daily schedules
+# 📋 Prerequisites
+
+Before running the project, make sure you have:
+
+- A modern web browser (Chrome, Firefox, Edge, Safari)
+- Visual Studio Code (recommended)
+- Live Server extension (optional, for a better development experience)
 
 ---
 
-## 🛠️ Tech Stack
+# ⚡ Features at a Glance
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla JS)
-
----
-
-## 🤝 How to Contribute
-
-We welcome contributions from everyone! To contribute:
-
-1. Fork this repository.
-2. Clone your fork.
-3. Create a new branch.
-4. Make your changes.
-5. Commit your changes with a meaningful commit message.
-6. Push your branch.
-7. Open a Pull Request.
-
-Please make sure your code follows the existing project structure and coding style.
+- 🗓️ Organize daily routines efficiently
+- 📌 Plan and manage daily tasks
+- 📊 Monitor progress through an intuitive interface
+- 🎯 Stay focused with productivity-oriented design
+- 📱 Easy-to-use and beginner-friendly layout
 
 ---
 
-## 📌 Contribution Guidelines
+# 🛠️ Technologies Used
 
-- Keep pull requests focused on a single feature or bug fix.
-- Write clear and descriptive commit messages.
-- Test your changes before submitting.
-- Check for existing issues before creating a new one.
-
----
-
-## 🌐 Browser Compatibility
-
-DayZen works on all modern browsers, including:
-
-- Google Chrome
-- Mozilla Firefox
-- Microsoft Edge
-- Safari
+| Technology | Purpose |
+|------------|---------|
+| HTML5 | Page Structure |
+| CSS3 | Styling and Layout |
+| JavaScript | Interactive Functionality |
 
 ---
 
-## 📸 Screenshots
+# 🤝 Contribution Workflow
 
-Screenshots of the application can be added here as the project evolves.
+We appreciate every contribution to DayZen!
 
-> _Feel free to contribute UI screenshots after implementing new features._
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit using a meaningful message.
+5. Push your branch.
+6. Submit a Pull Request.
 
 ---
 
-## ⭐ Support
+# 📌 Best Practices for Contributors
 
-If you like this project, consider giving it a ⭐ on GitHub. It helps the project reach more contributors and encourages continued development.
+- Follow the existing project structure.
+- Keep code clean and readable.
+- Test changes before creating a Pull Request.
+- Avoid unrelated changes in a single PR.
+- Write descriptive commit messages.
+
+---
+
+# 🐞 Found a Bug?
+
+If you encounter a bug or have a feature suggestion:
+
+- Open a GitHub Issue.
+- Describe the problem clearly.
+- Include screenshots if applicable.
+- Mention the steps to reproduce the issue.
+
+---
+
+# 🌟 Support the Project
+
+If you find DayZen helpful, consider giving the repository a ⭐ on GitHub. Your support encourages contributors and helps the project reach more developers.
+
+---
+
+# 📄 License
+
+Please refer to the repository's LICENSE file for licensing information.
 
 
 Contributed by Megha 🚀
