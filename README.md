@@ -153,7 +153,6 @@ Screenshots of the application can be added here as the project evolves.
 
 If you like this project, consider giving it a ⭐ on GitHub. It helps the project reach more contributors and encourages continued development.
 
-
 Contributed by Megha 🚀
 
 ## Help and Support
