@@ -85,6 +85,74 @@ Use Live Server in VS Code for a better development experience:
 - Integrate with health monitoring apps, insead of showing the entire health stats. we can make it simple by giving a weighted score on all the aspects.
 - Implementing the screen time tracker, not just reading the hours used but the user must be able to neglect the apps that are usefull for productivity so that it does not add up in the screen time.
 
+---
+
+## ✨ Features
+
+- 📅 Organize and manage daily routines
+- ⏰ Set reminders for important tasks
+- 📊 Track daily productivity and habits
+- 📱 Simple and intuitive user interface
+- 🎯 Designed for users with structured daily schedules
+
+---
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+
+---
+
+## 🤝 How to Contribute
+
+We welcome contributions from everyone! To contribute:
+
+1. Fork this repository.
+2. Clone your fork.
+3. Create a new branch.
+4. Make your changes.
+5. Commit your changes with a meaningful commit message.
+6. Push your branch.
+7. Open a Pull Request.
+
+Please make sure your code follows the existing project structure and coding style.
+
+---
+
+## 📌 Contribution Guidelines
+
+- Keep pull requests focused on a single feature or bug fix.
+- Write clear and descriptive commit messages.
+- Test your changes before submitting.
+- Check for existing issues before creating a new one.
+
+---
+
+## 🌐 Browser Compatibility
+
+DayZen works on all modern browsers, including:
+
+- Google Chrome
+- Mozilla Firefox
+- Microsoft Edge
+- Safari
+
+---
+
+## 📸 Screenshots
+
+Screenshots of the application can be added here as the project evolves.
+
+> _Feel free to contribute UI screenshots after implementing new features._
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a ⭐ on GitHub. It helps the project reach more contributors and encourages continued development.
+
 
 Contributed by Megha 🚀
 
